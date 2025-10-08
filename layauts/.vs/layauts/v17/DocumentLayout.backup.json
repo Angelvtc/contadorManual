@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\angel\\OneDrive\\Documents\\Contador Manual\\layauts\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C42BF008-4C34-405D-B8D9-41AE53DBB6AB}|layauts\\layauts.csproj|c:\\users\\angel\\onedrive\\documents\\contador manual\\layauts\\layauts\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C42BF008-4C34-405D-B8D9-41AE53DBB6AB}|layauts\\layauts.csproj|solutionrelative:layauts\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Documents\\Contador Manual\\layauts\\layauts\\MainPage.xaml",
+              "RelativeDocumentMoniker": "layauts\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\angel\\OneDrive\\Documents\\Contador Manual\\layauts\\layauts\\MainPage.xaml*",
+              "RelativeToolTip": "layauts\\MainPage.xaml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-26T13:45:25.1Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

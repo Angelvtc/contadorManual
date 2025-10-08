@@ -18,7 +18,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ContadorManual.GUI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+01cab79734aad76a8ed1d021004dc5b739d7c8ea")]
 [assembly: System.Reflection.AssemblyProductAttribute("ContadorManual.GUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ContadorManual.GUI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

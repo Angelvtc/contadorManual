@@ -36,9 +36,10 @@
               "RelativeDocumentMoniker": "ContadorManual.GUI\\MainPage.xaml",
               "ToolTip": "C:\\Users\\angel\\OneDrive\\Documents\\Contador Manual\\ContadorManual.GUI\\MainPage.xaml",
               "RelativeToolTip": "ContadorManual.GUI\\MainPage.xaml",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAACUAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-09-23T14:09:05.154Z"
+              "WhenOpened": "2025-09-23T14:09:05.154Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -48,7 +49,7 @@
               "RelativeDocumentMoniker": "ContadorManual.GUI\\MainPage.xaml.cs",
               "ToolTip": "C:\\Users\\angel\\OneDrive\\Documents\\Contador Manual\\ContadorManual.GUI\\MainPage.xaml.cs",
               "RelativeToolTip": "ContadorManual.GUI\\MainPage.xaml.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAIAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-23T14:08:46.949Z",
               "EditorCaption": ""
@@ -63,7 +64,8 @@
               "RelativeToolTip": "ContadorManual.GUI\\MauiProgram.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-23T14:08:22.013Z"
+              "WhenOpened": "2025-09-23T14:08:22.013Z",
+              "EditorCaption": ""
             }
           ]
         }

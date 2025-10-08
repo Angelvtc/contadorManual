@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\angel\\OneDrive\\Documents\\Contador Manual\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C62EF6B3-F3D7-421C-81BF-ABB02D43FC93}|ContadorManual.GUI\\ContadorManual.GUI.csproj|c:\\users\\angel\\onedrive\\documents\\contador manual\\contadormanual.gui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C62EF6B3-F3D7-421C-81BF-ABB02D43FC93}|ContadorManual.GUI\\ContadorManual.GUI.csproj|solutionrelative:contadormanual.gui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{C62EF6B3-F3D7-421C-81BF-ABB02D43FC93}|ContadorManual.GUI\\ContadorManual.GUI.csproj|c:\\users\\angel\\onedrive\\documents\\contador manual\\contadormanual.gui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C62EF6B3-F3D7-421C-81BF-ABB02D43FC93}|ContadorManual.GUI\\ContadorManual.GUI.csproj|solutionrelative:contadormanual.gui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C62EF6B3-F3D7-421C-81BF-ABB02D43FC93}|ContadorManual.GUI\\ContadorManual.GUI.csproj|c:\\users\\angel\\onedrive\\documents\\contador manual\\contadormanual.gui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{C62EF6B3-F3D7-421C-81BF-ABB02D43FC93}|ContadorManual.GUI\\ContadorManual.GUI.csproj|solutionrelative:contadormanual.gui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C62EF6B3-F3D7-421C-81BF-ABB02D43FC93}|ContadorManual.GUI\\ContadorManual.GUI.csproj|c:\\users\\angel\\onedrive\\documents\\contador manual\\contadormanual.gui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C62EF6B3-F3D7-421C-81BF-ABB02D43FC93}|ContadorManual.GUI\\ContadorManual.GUI.csproj|solutionrelative:contadormanual.gui\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,33 +30,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "MainPage.xaml",
               "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Documents\\Contador Manual\\ContadorManual.GUI\\MainPage.xaml",
               "RelativeDocumentMoniker": "ContadorManual.GUI\\MainPage.xaml",
               "ToolTip": "C:\\Users\\angel\\OneDrive\\Documents\\Contador Manual\\ContadorManual.GUI\\MainPage.xaml",
               "RelativeToolTip": "ContadorManual.GUI\\MainPage.xaml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAACUAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-09-23T14:09:05.154Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "MainPage.xaml.cs",
               "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Documents\\Contador Manual\\ContadorManual.GUI\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "ContadorManual.GUI\\MainPage.xaml.cs",
               "ToolTip": "C:\\Users\\angel\\OneDrive\\Documents\\Contador Manual\\ContadorManual.GUI\\MainPage.xaml.cs",
               "RelativeToolTip": "ContadorManual.GUI\\MainPage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-23T14:08:46.949Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "MauiProgram.cs",
               "DocumentMoniker": "C:\\Users\\angel\\OneDrive\\Documents\\Contador Manual\\ContadorManual.GUI\\MauiProgram.cs",
               "RelativeDocumentMoniker": "ContadorManual.GUI\\MauiProgram.cs",
